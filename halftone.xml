@@ -12,34 +12,37 @@
   <remove-project name="kernel/prebuilts/5.15/x86-64" />
   <remove-project name="kernel/prebuilts/6.1/arm64" />
   <remove-project name="kernel/prebuilts/6.1/x86-64" />
-  <remove-project name="kernel/prebuilts/6.12/arm64" />
-  <remove-project name="kernel/prebuilts/6.12/x86-64" />
   <remove-project name="kernel/prebuilts/6.18/arm64" />
   <remove-project name="kernel/prebuilts/6.18/x86-64" />
-  <remove-project name="kernel/prebuilts/6.6/arm64" />
-  <remove-project name="kernel/prebuilts/6.6/x86-64" />
-  <remove-project name="kernel/prebuilts/common-modules/trusty/6.12/arm64" />
   <remove-project name="kernel/prebuilts/common-modules/trusty/6.18/arm64" />
-  <remove-project name="kernel/prebuilts/common-modules/trusty/6.6/arm64" />
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/5.10/arm64" />
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/5.10/x86-64" />
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/5.15/arm64" />
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/5.15/x86-64" />
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/6.1/arm64" />
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/6.1/x86-64" />
-  <remove-project name="kernel/prebuilts/common-modules/virtual-device/6.12/arm64" />
-  <remove-project name="kernel/prebuilts/common-modules/virtual-device/6.12/x86-64" />
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/6.18/arm64" />
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/6.18/x86-64" />
-  <remove-project name="kernel/prebuilts/common-modules/virtual-device/6.6/arm64" />
-  <remove-project name="kernel/prebuilts/common-modules/virtual-device/6.6/x86-64" />
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/mainline/arm64" />
   <remove-project name="kernel/prebuilts/common-modules/virtual-device/mainline/x86-64" />
   <remove-project name="kernel/prebuilts/mainline/arm64" />
   <remove-project name="kernel/prebuilts/mainline/x86-64" />
   <remove-project name="platform/prebuilts/qemu-kernel" />
 
+  <!-- Need interfaces Qualcomm does not publish -->
+  <remove-project name="platform/packages/apps/Gallery2" />
+  <remove-project name="platform/vendor/codeaurora/packages/apps/SoundRecorder" />
+  <remove-project name="platform/vendor/qcom-opensource/crosvm-gunyah" />
+  <remove-project name="platform/vendor/qcom/opensource/commonsys/wifi" />
+
   <!-- Halftone OS -->
   <project path="vendor/halftone" name="android_vendor_halftone" remote="halftone" />
+
+  <!-- Forks -->
+  <remove-project name="platform/build/soong" />
+  <project path="build/soong" name="android_build_soong" remote="halftone">
+    <linkfile dest="Android.bp" src="root.bp"/>
+    <linkfile dest="bootstrap.bash" src="bootstrap.bash"/>
+  </project>
 
 </manifest>
