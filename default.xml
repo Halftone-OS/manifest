@@ -19,6 +19,8 @@
   <!-- Everything that is ours or differs from CodeLinaro -->
   <include name="halftone.xml" />
 
+  <include name="pixel.xml" />
+
   <!-- Devices, only synced when their group is asked for -->
   <include name="devices/metroid.xml" />
 
