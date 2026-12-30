@@ -5,7 +5,7 @@
   <remote name="pixelos"
           fetch="https://gitlab.com/PixelOS-AOSP" />
 
-  <project path="vendor/pixel/gms" name="proprietary_vendor_pixel_gms-17.2" remote="pixelos" revision="4069da085dd46bcf84baf49494f9d72c170688e2" upstream="seventeen-qpr2" />
+  <project path="vendor/pixel/gms" name="proprietary_vendor_pixel_gms-17" remote="pixelos" revision="7feb3322ac4a0849f32d8b95e565e73cf6774a20" upstream="seventeen" />
   <project path="vendor/pixel/launcher" name="proprietary_vendor_pixel_launcher" remote="pixelos" revision="67ed56a43d89158436bb249e8e5633afdfc845a0" upstream="seventeen" />
   <project path="vendor/pixel/themepicker" name="proprietary_vendor_pixel_themepicker" remote="pixelos" revision="28a194eb2eeddb8985723501a1688a9b71d3c356" upstream="seventeen" />
   <project path="vendor/pixel/clocks" name="proprietary_vendor_pixel_clocks" remote="pixelos" revision="ac4dbf812786b6fc4dc2295a2da89e7ad0006031" upstream="seventeen" />
