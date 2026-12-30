@@ -8,10 +8,7 @@
   <!-- Vendor SELinux rules for recovery, vendor itself is the stock image -->
   <project path="device/qcom/sepolicy_vndr/sm8750" name="android_device_qcom_sepolicy_vndr" remote="lineage" revision="lineage-24.0-caf-sm8750" groups="notdefault,metroid" />
 
-  <!-- Recovery HALs -->
+  <!-- Recovery boot slot HAL -->
   <project remote="clo-la" name="platform/hardware/qcom/bootctrl" path="hardware/qcom/bootctrl" revision="bdc63e5f9adc54a11c4b5e089c4070cf247102ae" upstream="refs/heads/android-core.lnx.16.0.r2-rel" groups="notdefault,metroid" />
-  <project remote="clo-la" name="platform/vendor/qcom-opensource/healthd-ext" path="vendor/qcom/opensource/healthd-ext" revision="51aa3119bf4c6b66630191bac0d59389a8ce4237" upstream="refs/heads/android-core.lnx.16.0.r2-rel" groups="notdefault,metroid">
-    <linkfile dest="vendor/qcom/defs/product-defs/vendor/health_product.mk" src="health-vendor-product.mk" />
-  </project>
   <project remote="clo-la" name="platform/vendor/qcom-opensource/recovery-ext" path="vendor/qcom/opensource/recovery-ext" revision="c74a6607b79a31d28f53a575806c1866f32fe457" upstream="refs/heads/android-core.lnx.16.0.r2-rel" groups="notdefault,metroid" />
 </manifest>
