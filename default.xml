@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote name="halftone"
+          fetch="https://github.com/Halftone-OS"
+          revision="seventeen" />
+
+  <remote name="metroid"
+          fetch="https://github.com/Vints-Does-Metroid"
+          revision="main" />
+
+  <remote name="lineage"
+          fetch="https://github.com/LineageOS"
+          revision="lineage-24.0" />
+
+  <!-- Unmodified CodeLinaro release, replaced as a whole on every update -->
+  <include name="system.xml" />
+
+  <!-- Everything that is ours or differs from CodeLinaro -->
+  <include name="halftone.xml" />
+
+  <!-- Devices, only synced when their group is asked for -->
+  <include name="devices/metroid.xml" />
+
+</manifest>
