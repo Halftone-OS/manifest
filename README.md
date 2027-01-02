@@ -123,8 +123,7 @@ m
 ### Nothing Phone (3)
 
 > [!IMPORTANT]
-> Work in progress. It has not been booted on a phone yet, and this manifest
-> does not have our recovery yet.
+> Work in progress. It has not been booted on a phone yet.
 
 Sync with `-g default,metroid`. You also need files from your own stock dump,
 which we don't publish. [The device tree](https://github.com/Vints-Does-Metroid/msm-Metroid-device)
@@ -149,7 +148,8 @@ git push git@github.com:YOUR_NAME/android_packages_apps_Settings.git my-change
 ```
 
 Open the pull request against the branch `seventeen` of
-[Halftone-OS](https://github.com/Halftone-OS). `frameworks/base` is a GitHub fork,
-so choose Halftone-OS there by hand, GitHub suggests LineageOS.
+[Halftone-OS](https://github.com/Halftone-OS). `frameworks/base` and
+`system/core` are GitHub forks, so choose Halftone-OS there by hand, GitHub
+suggests LineageOS.
 
 Keep the author of commits you pick from somewhere else, and say where they are from.
