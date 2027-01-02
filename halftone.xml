@@ -36,6 +36,7 @@
 
   <!-- Halftone OS -->
   <project path="vendor/halftone" name="android_vendor_halftone" remote="halftone" />
+  <project path="packages/apps/HalftoneGlyph" name="android_packages_apps_HalftoneGlyph" remote="halftone" />
 
   <!-- Forks -->
   <remove-project name="platform/build/soong" />
@@ -43,5 +44,13 @@
     <linkfile dest="Android.bp" src="root.bp"/>
     <linkfile dest="bootstrap.bash" src="bootstrap.bash"/>
   </project>
+  <remove-project name="platform/frameworks/av" />
+  <project path="frameworks/av" name="android_frameworks_av" remote="halftone" />
+  <remove-project name="platform/frameworks/base" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="halftone" />
+  <remove-project name="platform/packages/apps/Launcher3" />
+  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" remote="halftone" />
+  <remove-project name="platform/packages/apps/Settings" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="halftone" />
 
 </manifest>
